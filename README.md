@@ -12,14 +12,15 @@
 
 - Luo ja käynnistä virtuaaliympäristö
 
-py -3.13 -m venv .venv
+py -3.13 -m venv .venv<br>
+&<br>
 .venv\Scripts\Activate.ps1
 
-- Asenna riipppuvuudet
+- Asenna riippuvuudet
 
 pip install -r requirements.txt
 
-- Käynnistä palvelun
+- Käynnistä palvelin
 
 uvicorn app.main:app --reload
 
